@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZPARK</title>
+
+    <link rel="stylesheet" href="style2.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+        <div id="navHamg" class="overlay">
+
+            <!-- Button to close the overlay navigation -->
+            <a href="javascript:void(0)" id="closebtn" onclick="closeNav()">
+                <img class="botonHamImg" src="/img/NUEVOSVG/menuHambA.svg" alt="botonHamburguesa" height="35px"
+                    width="auto">
+            </a>
+
+            <!-- Overlay content -->
+            <div class="overlay-content">
+                <hr>
+                <a href="conferencias.html">CONFERENCIAS</a>
+                <hr>
+                <a href="conciertos.html">CONCIERTOS</a>
+                <hr>
+                <a href="vip.html">FIESTAS VIP</a>
+                <hr>
+                <a href="corporativo.html">CORPORATIVOS</a>
+                <hr>
+                <a href="cultural.html">CULTURA</a>
+                <hr>
+                <a href="benefico.html">BENÉFICOS</a>
+                <hr>
+                <a href="#footer-placeholder" onclick="closeNav()">CONTACTO</a>
+                <hr>
+
+                <img src="/img/NUEVOSVG/zaprkNombreB.svg" alt="">
+            </div>
+
+        </div>
+        <button id="botonNavAbrir" onclick="openNav()">
+            <img class="botonHamImg" src="/img/NUEVOSVG/menuHambB.svg" alt="botonHamburguesa">
+        </button>
+
+        <a href="index.html"><img src="/img/NUEVOSVG/zparkNombreA.svg" alt="sparkLogo" height="18vh" width="auto"></a>
+    </nav>
+
+    <section>
+        <div class="titulosAnim">
+            <h2 class="scrollAnim">CULTURALES<span>CULTURALES</span></h2>
+            <h2 class="scrollAnim">CULTURALES<span>CULTURALES</span></h2>
+            <h2 class="scrollAnim">CULTURALES<span>CULTURALES</span></h2>
+        </div>
+        
+        <p id="texto">Transformamos cada evento cultural en un encuentro único lleno de arte, música y emoción.</p> 
+        
+        <div class="conferencias">
+            <img class="imgConferencias" src="./img/cultura1.jpg" alt="">
+            <h2 class="conferenciasTitulo">Festival Internacional de Jazz 2025</h2>
+            <p class="conferenciasTexto">Distintos puntos de la Ciudad de Buenos Aires</p>
+        </div>
+
+        <div class="conferencias">
+            <img class="imgConferencias" src="./img/cultura2.jpg" alt="">
+            <h2 class="conferenciasTitulo">Tango BA Festival y Mundial 2025</h2>
+            <p class="conferenciasTexto">Buenos Aires, Argentina</p>
+        </div>
+
+        <div class="conferencias">
+            <img class="imgConferencias" src="./img/cultura3.png" alt="">
+            <h2 class="conferenciasTitulo">Festival Internacional de Cine 2025</h2>
+            <p class="conferenciasTexto">Mar del Plata, Argentina</p>
+        </div>
+    </section>
+        
+    <div id="footer-placeholder"></div>
+
+    <script src="/script.js"></script>
+    <script src="/componente.js"></script>
+</body>
+</html>
