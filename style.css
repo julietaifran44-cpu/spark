@@ -377,10 +377,11 @@ nav {
 }
 
 .fondoCuadrado{
-    background-image: url(/img/NUEVOSVG/cartel.svg);
+    background-image: url(./img/NUEVOSVG/cartel.svg);
     background-size: contain;
     background-position: right;
     background-repeat: no-repeat;
     padding: 2rem 1rem 4rem 2rem;
     margin: 0vh 0vh 7vh 4vh;
 }
+
