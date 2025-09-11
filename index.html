@@ -4,53 +4,64 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SPARK</title>
+    <title>ZPARK</title>
 
     <link rel="stylesheet" href="style.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    <link
+        href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
         rel="stylesheet">
 </head>
 
 <body>
-    <!-- <section>
-       <h1>SPARK PRODUCTORA DE EVENTOS</h1> 
-       <img src="" alt="">
-       <button>VIVILO</button>
-    </section>
- -->
+    <div id="inicio">
+        <h1>SPARK PRODUCTORA DE EVENTOS</h1>
+        <img id="inicioLogo" src="/img/NUEVOSVG/zparkNombreA.svg" alt="">
+       <button onclick="ocultarInicio()">VIVILO</button>
+       <video id="videoInicio" autoplay muted loop>
+            <source src="/img/inicio.mp4" type="video/mp4">
+        </video>
+    </div>
+       
+
     <nav>
         <div id="navHamg" class="overlay">
 
             <!-- Button to close the overlay navigation -->
             <a href="javascript:void(0)" id="closebtn" onclick="closeNav()">
-                <img src="/img/SVG/menú N.svg" alt="botonHamburguesa" height="35px" width="auto">
+                <img class="botonHamImg" src="/img/NUEVOSVG/menuHambA.svg" alt="botonHamburguesa" height="35px"
+                    width="auto">
             </a>
 
             <!-- Overlay content -->
             <div class="overlay-content">
-                <a href="#">CONCIERTOS</a>
                 <hr>
-                <a href="#">FIESTAS VIP</a>
+                <a href="conferencias.html">CONFERENCIAS</a>
                 <hr>
-                <a href="#">EVENTOS CORPORATIVOS</a>
+                <a href="conciertos.html">CONCIERTOS</a>
                 <hr>
-                <a href="#">CONFERENCIAS</a>
+                <a href="vip.html">FIESTAS VIP</a>
                 <hr>
-                <a href="#">EVENTOS CULTURALES</a>
+                <a href="corporativo.html">CORPORATIVOS</a>
                 <hr>
-                <a href="#">EVENTOS BENÉFICOS</a>
+                <a href="cultural.html">CULTURA</a>
                 <hr>
+                <a href="benefico.html">BENÉFICOS</a>
+                <hr>
+                <a href="#footer-placeholder" onclick="closeNav()">CONTACTO</a>
+                <hr>
+
+                <img src="/img/NUEVOSVG/zaprkNombreB.svg" alt="">
             </div>
 
         </div>
         <button id="botonNavAbrir" onclick="openNav()">
-            <img id="botonNavAbrirImg" src="/img/SVG/menú N.svg" alt="botonHamburguesa" height="35px" width="auto">
+            <img class="botonHamImg" src="/img/NUEVOSVG/menuHambB.svg" alt="botonHamburguesa">
         </button>
 
-        <img src="/img/SVG/zparkNombreA.svg" alt="sparkLogo" height="20vh" width="auto">
+        <a href="index.html"><img src="/img/NUEVOSVG/zparkNombreA.svg" alt="sparkLogo" height="18vh" width="auto"></a>
     </nav>
 
     <section id="seccionPrincipal">
@@ -59,39 +70,75 @@
             <h2 class="scrollAnim">SERVICIOS<span>SERVICIOS</span></h2>
             <h2 class="scrollAnim">SERVICIOS<span>SERVICIOS</span></h2>
         </div>
-        
+
         <div id="inicioBotones">
-            <a><img class="inicioImg" src="./img/SVG/conferencia N.svg" alt=""></a>
-            <a><img class="inicioImg" src="./img/SVG/shows N.svg" alt=""></a>
-            <a><img id="vipImg" class="inicioImg" src="./img/SVG/vip N.svg" alt=""></a>
-            <a><img id="corporativoImg" class="inicioImg" src="./img/SVG/corporativo N.svg" alt=""></a>
-            <a><img id="culturaImg" class="inicioImg" src="./img/SVG/cultura N.svg" alt=""></a>
-            <a><img class="inicioImg" src="./img/SVG/benéfico N.svg" alt=""></a>
+            <a href="conferencias.html"><img class="inicioImg" src="./img/NUEVOSVG/conferencias.svg" alt=""></a>
+            <a href="conciertos.html"><img class="inicioImg" src="./img/NUEVOSVG/shows.svg" alt=""></a>
+            <a href="vip.html"><img id="vipImg" class="inicioImg" src="./img/NUEVOSVG/vip.svg" alt=""></a>
+            <a href="corporativo.html"><img id="corporativoImg" class="inicioImg" src="./img/NUEVOSVG/corporativo.svg" alt=""></a>
+            <a href="cultural.html"><img id="culturaImg" class="inicioImg" src="./img/NUEVOSVG/cultura.svg" alt=""></a>
+            <a href="benefico.html"><img class="inicioImg" src="./img/NUEVOSVG/benefico.svg" alt=""></a>
         </div>
-        
+    </section>
+
+
+    <section id="segundaSeccion">
+        <video id="videoExp" autoplay muted loop>
+            <source src="/img/exp_7.mp4" type="video/mp4">
+        </video>
+
         <div id="experiencias">
             <div class="titulosAnim">
-            <h2 class="scrollAnim">EXPERIENCIAS<span>EXPERIENCIAS</span></h2>
-            <h2 class="scrollAnim">EXPERIENCIAS<span>EXPERIENCIAS</span></h2>
-            <h2 class="scrollAnim">EXPERIENCIAS<span>EXPERIENCIAS</span></h2>
+                <h2 class="scrollAnim"><span id="spanBlanco">EXPERIENCIAS</span>EXPERIENCIAS</h2>
+                <h2 class="scrollAnim"><span id="spanBlanco">EXPERIENCIAS</span>EXPERIENCIAS</h2>
+                <h2 class="scrollAnim"><span id="spanBlanco">EXPERIENCIAS</span>EXPERIENCIAS</h2>
             </div>
 
-        <img id="video" src="/img/REDBULL.png" alt="video">
-        <img class="iconoEstrella" src="/img/SVG/zparkN.svg" alt="iconoZpark">
-        
-        <p class="subtitulos">DÓNDE ESTAMOS</p>
+            <p id="expTexto"><span>ZPARK EVENTS</span> se especializa en la producción integral de eventos y propuestas
+                digitales
+                generando experiencias diferenciales, creativas, tecnológicas e innovadoras.</p>
 
+            <div class="contenedorSlider">
+                <div class="tarjetasTodo">
+                    <div class="tarjeta">
+                        <img class="expImg" src="/img/ETERNAUTA.png" alt="">
+                        <hr>
+                        <p class="tarjetaSubtitulo">NETFLIX - EL ETERNAUTA</p>
+                        <p class="tarjetaTexto">Bs. As. Argentina</p>
+                    </div>
+                    <div class="tarjeta">
+                        <img class="expImg" src="/img/COMICCON2.png" alt="">
+                        <hr>
+                        <p class="tarjetaSubtitulo">COMICCON</p>
+                        <p class="tarjetaTexto">Bs. As. Argentina</p>
+                    </div>
+                    <div class="tarjeta">
+                        <img class="expImg" src="/img/redbull.png" alt="">
+                        <hr>
+                        <p class="tarjetaSubtitulo">RED BULL - BATALLA</p>
+                        <p class="tarjetaTexto">Bs. As. Argentina</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-        <img class="iconoEstrella" src="/img/SVG/zparkN.svg" alt="iconoZpark">
-        
-        <p class="subtitulos">DÓNDE ESTAMOS</p>
+    <section id="terceraSeccion">
+        <img class="iconoEstrella" src="/img/NUEVOSVG/zparkEstrellaN.svg" alt="iconoZpark">
+
+        <p id="subtitulosMapa">DÓNDE ESTAMOS</p>
+
+        <img id="mapa" src="/img/mapa.svg" alt="">
+    </section>
+
+    <section id="cuartaSeccion">
 
         <div class="fondoCuadrado">
             <p class="uniteTexto">Juntos podemos crear experiencias inolvidables con propósito y pasión.</p>
         </div>
-         </div>
-        
     </section>
+
+
 
 
     <div id="footer-placeholder"></div>

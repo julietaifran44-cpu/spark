@@ -1,0 +1,191 @@
+body {
+    margin: 0;
+    text-decoration: none;
+    font-family: "Inter", sans-serif;
+    font-style: normal;
+    background-color: #f6f6f6;
+}
+
+nav {
+    margin: 2vh 3vh;
+    padding: 1vh 2vh 1vh 3vh;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1;
+    height: 7vh;
+    background-color: #5e30c4;
+    box-shadow: 0px 2px 15px 1px rgba(37, 19, 77, 0.6);
+    -webkit-box-shadow: 0px 2px 15px 1px rgba(37, 19, 77, 0.6);
+    -moz-box-shadow: 0px 2px 15px 1px rgba(37, 19, 77, 0.6);
+    border-radius: 50px;
+    
+}
+
+.overlay {
+    height: 100%;
+    width: 0%;
+    position: fixed;
+    z-index: 2;
+    left: 0;
+    top: 0;
+    background-color: #181818;
+    overflow-x: hidden;
+    transition: 0.3s;
+}
+
+/* Position the content inside the overlay */
+.overlay-content {
+    position: relative;
+    top: 10%;
+    width: 100%;
+    height: 85%;
+    text-align: left;
+    margin-top: 30px;
+}
+
+
+/* The navigation links inside the overlay */
+.overlay a {
+    padding: 10px 30px;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 1.1rem;
+    color: #f6f6f6;
+    display: block;
+    transition: 0.3s;
+    /* Transition effects on hover (color) */
+}
+
+.overlay-content hr {
+    display: block;
+    margin: 3px 30px;
+    height: 1px;
+    border: 0;
+    border-top: 2px solid #f6f6f6;
+    color: #f6f6f6;
+
+}
+
+.overlay-content img{
+    height: 2vh;
+    position: absolute;
+    bottom: 20px;
+    margin-left: 41vw;
+}
+
+
+.overlay #closebtn img{
+    position: absolute;
+    right: 7%;
+    top: 4.2%;
+}
+
+#botonNavAbrir {
+    background: none;
+    border: none;
+    position: relative;
+}
+
+.botonHamImg{
+    height: 4.5vh;
+}
+
+#texto{
+    color: #5e30c4;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    text-align: center;
+    margin: 0vh 3vh;
+    margin-bottom: 7vh;
+}
+
+span{
+    height: 1px;
+    font-size: 3rem;
+    font-family: "Alfa Slab One", serif;
+    font-style: normal;
+    font-weight: 400;
+
+}
+
+.titulosAnim{
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    overflow: hidden;
+    color: #181818;
+    height: 10vh;
+
+    text-decoration: none;
+    font-family: "Alfa Slab One", serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 1.9rem;
+    margin-bottom: 20px;
+    margin-top: 7vh;
+
+}
+
+.titulosAnim .scrollAnim{
+    white-space: nowrap;
+    animation: scroll 5s linear infinite;
+    max-width: none;
+}
+
+.scrollAnim span{
+    color: #5e30c4;
+    margin-right: 1rem;
+    margin-left: 1rem;
+}
+
+
+@keyframes scroll{
+    0%{
+        transform: translate(0,0);
+    }
+    100%{
+        transform: translate(-50%, 0);
+    }
+}
+
+.imgConferencias{
+    width: 90vw;
+    display: block;
+    margin: 0 auto;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.conferencias{
+    background-color: #5e30c4;
+    margin: 7vh 4.5vw;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border: #181818 solid 2px;
+    padding-bottom: 3vh;
+}
+
+.conferenciasTitulo{
+    color: #f6f6f6;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 1.5rem;
+    text-align: left;
+    margin: 2vh 3vh;
+    
+}
+
+.conferenciasTexto{
+    color: #f6f6f6;
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    font-size: 1rem;
+    text-align: left;
+    margin: 1vh 3vh;
+}
